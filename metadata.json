@@ -1,0 +1,6 @@
+{
+  "name": "Olympiad Atlas",
+  "description": "A crisp academic landing page uniting five interactive Physics, Astronomy, and Mathematics Olympiad learning modules with track filtering, instant search, and a curated exam preparation roadmap.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -5,12 +5,9 @@ import path from 'path';
 import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
-  const base =
-    process.env.VITE_BASE_PATH ||
-    (process.env.GITHUB_PAGES === 'true' ? '/olympiad-atlas/' : '/');
 
   return {
-    base,
+    base: '/Olympiad-guide',
     plugins: [
       react(),
       tailwindcss(),

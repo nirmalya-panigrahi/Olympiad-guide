@@ -9,8 +9,8 @@ export function Footer() {
             Olympiad Atlas
           </p>
           <p className="mt-2 max-w-sm text-sm leading-relaxed text-[#4B5B73]">
-            An open visual index of interactive Physics, Astronomy, and
-            Mathematics learning modules curated by Nirmalya Panigrahi.
+            An open visual index of interactive Mathematics, Physics, and
+            Chemistry learning modules curated by Nirmalya Panigrahi.
           </p>
         </div>
 
@@ -43,7 +43,6 @@ export function Footer() {
       <div className="border-t border-[#DCE2EC]">
         <div className="mx-auto flex max-w-6xl flex-col gap-2 px-4 py-5 text-xs text-[#4B5B73] sm:flex-row sm:items-center sm:justify-between sm:px-6 lg:px-8">
           <p>© {new Date().getFullYear()} Olympiad Atlas · Nirmalya Panigrahi</p>
-          <p>Static open-access edition</p>
         </div>
       </div>
     </footer>

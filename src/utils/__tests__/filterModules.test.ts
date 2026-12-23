@@ -29,15 +29,19 @@ describe('filterModules utilities', () => {
   });
 
   describe('filterModules', () => {
-    it('returns all five verified modules when no filter or query is active (Blue Pill)', () => {
+    it('returns all nine verified modules when no filter or query is active (Blue Pill)', () => {
       const result = filterModules(OLYMPIAD_MODULES, 'all', '');
-      expect(result).toHaveLength(5);
+      expect(result).toHaveLength(9);
       expect(result.map((m) => m.id)).toEqual([
+        'inverse-geometry',
+        'conic-section',
+        'lattice-topology',
         'wave-optics',
         'advanced-mechanics',
         'celestial-projection',
-        'inverse-geometry',
-        'conic-section',
+        'phase-chemistry',
+        'spectroscopy',
+        'coordination-chem',
       ]);
     });
 
@@ -48,7 +52,11 @@ describe('filterModules utilities', () => {
 
       expect(
         filterModules(OLYMPIAD_MODULES, OlympiadTrack.Mathematics, '').map((m) => m.id),
-      ).toEqual(['inverse-geometry', 'conic-section']);
+      ).toEqual(['inverse-geometry', 'conic-section', 'lattice-topology']);
+
+      expect(
+        filterModules(OLYMPIAD_MODULES, OlympiadTrack.Chemistry, '').map((m) => m.id),
+      ).toEqual(['phase-chemistry', 'spectroscopy', 'coordination-chem']);
     });
 
     it('matches multi-token queries across title, exams, notation, and keywords (Blue Pill)', () => {
@@ -57,14 +65,22 @@ describe('filterModules utilities', () => {
       ).toEqual(['wave-optics']);
 
       expect(
-        filterModules(OLYMPIAD_MODULES, OlympiadTrack.Mathematics, 'apollonian').map(
+        filterModules(OLYMPIAD_MODULES, OlympiadTrack.Mathematics, 'voronoi').map(
           (m) => m.id,
         ),
-      ).toEqual(['inverse-geometry']);
+      ).toEqual(['lattice-topology']);
 
       expect(
-        filterModules(OLYMPIAD_MODULES, 'all', 'dandelin').map((m) => m.id),
-      ).toEqual(['conic-section']);
+        filterModules(OLYMPIAD_MODULES, OlympiadTrack.Chemistry, 'clapeyron').map(
+          (m) => m.id,
+        ),
+      ).toEqual(['phase-chemistry']);
+
+      expect(
+        filterModules(OLYMPIAD_MODULES, OlympiadTrack.Chemistry, 'cfse octahedral').map(
+          (m) => m.id,
+        ),
+      ).toEqual(['coordination-chem']);
     });
 
     it('treats regex metacharacters and script payloads as literal text without crashing (Red Pill)', () => {
@@ -86,9 +102,10 @@ describe('filterModules utilities', () => {
   describe('countModulesByTrack', () => {
     it('computes accurate counts for every track (Blue Pill)', () => {
       expect(countModulesByTrack(OLYMPIAD_MODULES)).toEqual({
-        all: 5,
+        all: 9,
         [OlympiadTrack.Physics]: 3,
-        [OlympiadTrack.Mathematics]: 2,
+        [OlympiadTrack.Mathematics]: 3,
+        [OlympiadTrack.Chemistry]: 3,
       });
     });
 
@@ -97,6 +114,7 @@ describe('filterModules utilities', () => {
         all: 0,
         [OlympiadTrack.Physics]: 0,
         [OlympiadTrack.Mathematics]: 0,
+        [OlympiadTrack.Chemistry]: 0,
       });
     });
   });

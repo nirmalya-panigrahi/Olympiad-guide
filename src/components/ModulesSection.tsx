@@ -10,14 +10,11 @@ export function ModulesSection() {
     searchQuery,
     filteredModules,
     trackCounts,
-    hasActiveFilters,
     setActiveTrack,
     setSearchQuery,
     clearSearch,
     resetFilters,
   } = useModuleFilter(OLYMPIAD_MODULES);
-
-  const showFeaturedLayout = !hasActiveFilters && filteredModules.length === 5;
 
   return (
     <section
@@ -61,12 +58,8 @@ export function ModulesSection() {
           />
         ) : (
           <div className="mt-8 grid gap-6 md:grid-cols-2 lg:grid-cols-3">
-            {filteredModules.map((module, index) => (
-              <ModuleCard
-                key={module.id}
-                module={module}
-                featured={showFeaturedLayout && index === 0}
-              />
+            {filteredModules.map((module) => (
+              <ModuleCard key={module.id} module={module} />
             ))}
           </div>
         )}

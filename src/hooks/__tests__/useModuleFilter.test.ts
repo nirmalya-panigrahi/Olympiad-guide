@@ -11,9 +11,10 @@ describe('useModuleFilter hook', () => {
 
     expect(result.current.activeTrack).toBe('all');
     expect(result.current.searchQuery).toBe('');
-    expect(result.current.filteredModules).toHaveLength(5);
+    expect(result.current.filteredModules).toHaveLength(9);
     expect(result.current.hasActiveFilters).toBe(false);
-    expect(result.current.trackCounts.all).toBe(5);
+    expect(result.current.trackCounts.all).toBe(9);
+    expect(result.current.trackCounts[OlympiadTrack.Chemistry]).toBe(3);
   });
 
   it('filters by track and search query together, then clears cleanly (Blue Pill)', () => {
@@ -42,7 +43,7 @@ describe('useModuleFilter hook', () => {
       result.current.resetFilters();
     });
     expect(result.current.activeTrack).toBe('all');
-    expect(result.current.filteredModules).toHaveLength(5);
+    expect(result.current.filteredModules).toHaveLength(9);
     expect(result.current.hasActiveFilters).toBe(false);
   });
 
@@ -53,7 +54,7 @@ describe('useModuleFilter hook', () => {
       result.current.setSearchQuery('   ');
     });
     expect(result.current.hasActiveFilters).toBe(false);
-    expect(result.current.filteredModules).toHaveLength(5);
+    expect(result.current.filteredModules).toHaveLength(9);
 
     act(() => {
       result.current.setSearchQuery('x'.repeat(MAX_SEARCH_LENGTH + 40));

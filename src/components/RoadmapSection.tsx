@@ -30,7 +30,7 @@ export function RoadmapSection() {
           </p>
         </div>
 
-        <div className="mt-12 grid gap-10 lg:grid-cols-2 lg:gap-12">
+        <div className="mt-12 grid gap-10 lg:grid-cols-3 lg:gap-8">
           {ROADMAP_TRACKS.map((pathway) => (
             <article
               key={pathway.track}

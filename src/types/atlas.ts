@@ -1,6 +1,7 @@
 export enum OlympiadTrack {
   Physics = 'Physics',
   Mathematics = 'Mathematics',
+  Chemistry = 'Chemistry',
 }
 
 export type TrackFilter = 'all' | OlympiadTrack;
@@ -11,7 +12,11 @@ export type PlateFallbackKey =
   | 'advanced-mechanics'
   | 'celestial-projection'
   | 'inverse-geometry'
-  | 'conic-section';
+  | 'conic-section'
+  | 'lattice-topology'
+  | 'phase-chemistry'
+  | 'spectroscopy'
+  | 'coordination-chem';
 
 export interface OlympiadModule {
   id: string;
@@ -26,6 +31,7 @@ export interface OlympiadModule {
   keywords: readonly string[];
   imageSrc: string;
   imageAlt: string;
+  imageClassName?: string;
   fallbackKey: PlateFallbackKey;
 }
 

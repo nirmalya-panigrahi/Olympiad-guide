@@ -2,6 +2,39 @@ import {OlympiadTrack, type RoadmapTrack} from '../types/atlas';
 
 export const ROADMAP_TRACKS: readonly RoadmapTrack[] = [
   {
+    track: OlympiadTrack.Mathematics,
+    competition: 'Mathematics Olympiad',
+    sequence: 'IOQM → RMO → INMO → IMO',
+    summary:
+      'Replace fragile coordinate bashing with projective insight, reflection symmetry, and circle-preserving transformations.',
+    stages: [
+      {
+        order: '01',
+        level: 'Regional & National',
+        title: 'Loci, Reflection & Eccentricity',
+        description:
+          'Internalize synthetic definitions of ellipses, parabolas, and hyperbolas along with tangent and optical-focus theorems.',
+        moduleIds: ['conic-section'],
+      },
+      {
+        order: '02',
+        level: 'National & International',
+        title: 'Circle Inversion & Orthogonality',
+        description:
+          'Turn daunting tangency chains and cyclic configurations into elementary collinearities and parallel lines using inversion.',
+        moduleIds: ['inverse-geometry'],
+      },
+      {
+        order: '03',
+        level: 'Combinatorial Geometry',
+        title: 'Discrete Lattices & Topological Invariants',
+        description:
+          'Connect planar lattice counting, triangulations, and Euler characteristic invariants to solve Olympiad grid and region proofs.',
+        moduleIds: ['lattice-topology'],
+      },
+    ],
+  },
+  {
     track: OlympiadTrack.Physics,
     competition: 'Physics & Astronomy Olympiad',
     sequence: 'NSEP / NSEA → INPhO / INAO → IPhO / IOAA',
@@ -35,27 +68,35 @@ export const ROADMAP_TRACKS: readonly RoadmapTrack[] = [
     ],
   },
   {
-    track: OlympiadTrack.Mathematics,
-    competition: 'Mathematics Olympiad',
-    sequence: 'IOQM → RMO → INMO → IMO',
+    track: OlympiadTrack.Chemistry,
+    competition: 'Chemistry Olympiad',
+    sequence: 'NSEC → INChO → IChO',
     summary:
-      'Replace fragile coordinate bashing with projective insight, reflection symmetry, and circle-preserving transformations.',
+      'Build quantitative physical chemistry intuition by seeing phase stability, equilibrium curves, and degrees of freedom on one visual plane.',
     stages: [
       {
         order: '01',
-        level: 'Regional & National',
-        title: 'Loci, Reflection & Eccentricity',
+        level: 'Qualifier & National',
+        title: 'Phase Equilibria & Critical Phenomena',
         description:
-          'Internalize synthetic definitions of ellipses, parabolas, and hyperbolas along with tangent and optical-focus theorems.',
-        moduleIds: ['conic-section'],
+          'Read pressure-temperature boundaries, triple and critical points, Gibbs phase rule states, and Clausius-Clapeyron slopes directly from curves.',
+        moduleIds: ['phase-chemistry'],
       },
       {
         order: '02',
-        level: 'National & International',
-        title: 'Circle Inversion & Orthogonality',
+        level: 'Analytical Interpretation',
+        title: 'Molecular Transitions & Spectroscopy',
         description:
-          'Turn daunting tangency chains and cyclic configurations into elementary collinearities and parallel lines using inversion.',
-        moduleIds: ['inverse-geometry'],
+          'Connect quantized electronic and vibrational energy gaps directly to absorption bands, peak selection, and Beer-Lambert analysis.',
+        moduleIds: ['spectroscopy'],
+      },
+      {
+        order: '03',
+        level: 'National & International',
+        title: 'Coordination Geometry & Crystal Field Theory',
+        description:
+          'Visualize octahedral and tetrahedral complexes, ligand field splitting, high- versus low-spin electron counts, and stabilization energies.',
+        moduleIds: ['coordination-chem'],
       },
     ],
   },

@@ -12,18 +12,19 @@ export function ModuleCard({module, featured = false}: ModuleCardProps) {
     <a
       href={module.url}
       className={`group flex h-full flex-col overflow-hidden rounded-lg border border-[#DCE2EC] bg-white transition-[transform,border-color] duration-200 ease-out hover:-translate-y-0.5 hover:border-[#1B3B6F]/60 ${
-        featured ? 'md:col-span-2 lg:col-span-2 lg:grid lg:grid-cols-12' : ''
+        featured ? 'md:col-span-2 lg:col-span-3 lg:grid lg:grid-cols-12' : ''
       }`}
     >
       <div
         className={`border-b border-[#EFF3F8] bg-[#F4F6FA] p-3 ${
-          featured ? 'lg:col-span-7 lg:border-b-0 lg:border-r lg:p-4' : ''
+          featured ? 'lg:col-span-6 lg:border-b-0 lg:border-r lg:p-4' : ''
         }`}
       >
         <PlateArtwork
           src={module.imageSrc}
           alt={module.imageAlt}
           fallbackKey={module.fallbackKey}
+          imageClassName={module.imageClassName}
           aspectClassName={featured ? 'aspect-[16/9] lg:h-full' : 'aspect-[16/9]'}
           className="rounded-sm"
         />
@@ -31,7 +32,7 @@ export function ModuleCard({module, featured = false}: ModuleCardProps) {
 
       <div
         className={`flex flex-1 flex-col p-5 sm:p-6 ${
-          featured ? 'lg:col-span-5 lg:justify-between lg:p-7' : ''
+          featured ? 'lg:col-span-6 lg:justify-between lg:p-8' : ''
         }`}
       >
         <div>

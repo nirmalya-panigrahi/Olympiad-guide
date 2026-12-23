@@ -12,7 +12,7 @@ export function Hero() {
       <div className="mx-auto grid max-w-6xl items-stretch gap-10 px-4 py-12 sm:px-6 sm:py-16 lg:grid-cols-12 lg:gap-12 lg:px-8 lg:py-20">
         <div className="flex flex-col justify-center lg:col-span-6">
           <p className="font-mono text-xs tracking-wide text-[#9A7B3E]">
-            Physics · Mathematics
+            Mathematics · Physics · Chemistry
           </p>
 
           <h1
@@ -23,9 +23,9 @@ export function Hero() {
           </h1>
 
           <p className="mt-5 max-w-[54ch] text-base leading-relaxed text-[#4B5B73] sm:text-lg">
-            Five interactive laboratory notebooks covering wave interference,
-            analytical mechanics, celestial projections, circle inversion, and
-            conic sections—built to sharpen geometric sight before the proof.
+            Nine interactive laboratory notebooks spanning circle inversion,
+            conics, lattice topology, optics, mechanics, celestial projections,
+            phase chemistry, spectroscopy, and coordination complexes.
           </p>
 
           <div className="mt-8 flex flex-wrap items-center gap-6">
@@ -33,7 +33,7 @@ export function Hero() {
               href="#modules"
               className="inline-flex min-h-[44px] items-center gap-2 rounded-md bg-[#1B3B6F] px-5 py-2.5 text-sm font-medium text-white transition-colors duration-150 hover:bg-[#132C54] whitespace-nowrap shrink-0"
             >
-              <span>Browse Five Modules</span>
+              <span>Browse Nine Modules</span>
               <ArrowDown className="h-4 w-4" aria-hidden="true" />
             </a>
 
@@ -46,9 +46,9 @@ export function Hero() {
           </div>
 
           <p className="mt-8 text-xs text-[#4B5B73] tabular-nums">
-            <span>5 interactive modules</span>
+            <span>9 interactive modules</span>
             <span className="mx-2 text-[#C3CEDE]" aria-hidden="true">·</span>
-            <span>IPhO, IOAA &amp; IMO tracks</span>
+            <span>IMO, IPhO, IOAA &amp; IChO tracks</span>
             <span className="mx-2 text-[#C3CEDE]" aria-hidden="true">·</span>
             <span>Open-access on GitHub Pages</span>
           </p>

@@ -64,6 +64,7 @@ export function countModulesByTrack(
     all: modules.length,
     [OlympiadTrack.Physics]: 0,
     [OlympiadTrack.Mathematics]: 0,
+    [OlympiadTrack.Chemistry]: 0,
   };
 
   for (const module of modules) {

@@ -7,24 +7,28 @@
 ![Vitest](https://img.shields.io/badge/Tested_with-Vitest-9A7B3E?style=flat-square&logo=vitest&logoColor=white)
 ![GitHub Pages](https://img.shields.io/badge/Deploy-GitHub_Pages-1B3B6F?style=flat-square&logo=github&logoColor=white)
 
-A crisp, academic light-themed landing page uniting five interactive **Physics**, **Astronomy**, and **Mathematics** Olympiad learning modules under one distraction-free index.
+A crisp, academic light-themed landing page uniting nine interactive **Mathematics**, **Physics** (including astronomy), and **Chemistry** Olympiad learning modules under one distraction-free index.
 
 ## Included Modules
 
 | Plate | Module | Track | Target Exams | Link |
 | :--- | :--- | :--- | :--- | :--- |
-| 01 | **Wave Optics** | Physics | IPhO · INPhO · NSEP | [Open Module](https://nirmalya-panigrahi.github.io/learn-wave-optics/) |
-| 02 | **Advanced Mechanics** | Physics | IPhO · INPhO · APhO | [Open Module](https://nirmalya-panigrahi.github.io/learn-advanced-mechanics/) |
-| 03 | **Celestial Projection** | Physics | IOAA · INAO · NSEA | [Open Module](https://nirmalya-panigrahi.github.io/learn-celestial-projection/) |
-| 04 | **Inverse Geometry** | Mathematics | IMO · INMO · RMO | [Open Module](https://nirmalya-panigrahi.github.io/learn-inverse-geometry/) |
-| 05 | **Conic Sections** | Mathematics | IMO · INMO · JEE Adv | [Open Module](https://nirmalya-panigrahi.github.io/learn-conic-section/) |
+| 01 | **Inverse Geometry** | Mathematics | IMO · INMO · RMO | [Open Module](https://nirmalya-panigrahi.github.io/learn-inverse-geometry/) |
+| 02 | **Conic Sections** | Mathematics | IMO · INMO · JEE Adv | [Open Module](https://nirmalya-panigrahi.github.io/learn-conic-section/) |
+| 03 | **Lattice Topology** | Mathematics | IMO · INMO · RMO | [Open Module](https://nirmalya-panigrahi.github.io/learn-lattice-topology/) |
+| 04 | **Wave Optics** | Physics | IPhO · INPhO · NSEP | [Open Module](https://nirmalya-panigrahi.github.io/learn-wave-optics/) |
+| 05 | **Advanced Mechanics** | Physics | IPhO · INPhO · APhO | [Open Module](https://nirmalya-panigrahi.github.io/learn-advanced-mechanics/) |
+| 06 | **Celestial Projection** | Physics | IOAA · INAO · NSEA | [Open Module](https://nirmalya-panigrahi.github.io/learn-celestial-projection/) |
+| 07 | **Phase Chemistry** | Chemistry | IChO · INChO · NSEC | [Open Module](https://nirmalya-panigrahi.github.io/learn-phase-chemistry/) |
+| 08 | **Spectroscopy** | Chemistry | IChO · INChO · NSEC | [Open Module](https://nirmalya-panigrahi.github.io/learn-spectroscopy/) |
+| 09 | **Coordination Chemistry** | Chemistry | IChO · INChO · NSEC | [Open Module](https://nirmalya-panigrahi.github.io/learn-coordination-chem/) |
 
 ## Features
 
 - **Crisp Academic Aesthetic**: Deep Prussian navy ink (`#0F2342`) and muted brass index accents (`#9A7B3E`) over alabaster paper (`#F8F9FC`) with custom engraving-style scientific plates and inline SVG fallbacks.
 - **Same-Tab Navigation**: Semantic anchor links launch each interactive module directly in the same browser tab while preserving natural Back button history.
-- **Track Filtering & Instant Search**: Filter by `All Tracks`, `Physics` (including astronomy & astrophysics), or `Mathematics` and search across titles, topics, formulas, and exam codes with zero-result recovery.
-- **Curated Olympiad Roadmap**: Maps how each module connects national qualifiers to international competitions across Physics & Astronomy (`IPhO / IOAA`) and Mathematics (`IMO`).
+- **Track Filtering & Instant Search**: Filter by `All Tracks`, `Mathematics`, `Physics` (including astronomy & astrophysics), or `Chemistry` and search across titles, topics, formulas, and exam codes with zero-result recovery.
+- **Curated Olympiad Roadmap**: Maps how each module connects national qualifiers to international competitions across Mathematics (`IMO`), Physics & Astronomy (`IPhO / IOAA`), and Chemistry (`IChO`).
 - **Responsive & Accessible**: Fluid mobile-first layout, accessible touch targets (`>= 44px`), keyboard navigation, skip link, and `prefers-reduced-motion` support.
 - **Static & Secret-Free**: Zero backend, zero runtime API keys, and automated GitHub Pages deployment.
 

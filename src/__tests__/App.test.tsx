@@ -4,15 +4,19 @@ import {describe, expect, it} from 'vitest';
 import App from '../App';
 
 const EXPECTED_URLS = [
+  'https://nirmalya-panigrahi.github.io/learn-inverse-geometry/',
+  'https://nirmalya-panigrahi.github.io/learn-conic-section/',
+  'https://nirmalya-panigrahi.github.io/learn-lattice-topology/',
   'https://nirmalya-panigrahi.github.io/learn-wave-optics/',
   'https://nirmalya-panigrahi.github.io/learn-advanced-mechanics/',
   'https://nirmalya-panigrahi.github.io/learn-celestial-projection/',
-  'https://nirmalya-panigrahi.github.io/learn-inverse-geometry/',
-  'https://nirmalya-panigrahi.github.io/learn-conic-section/',
+  'https://nirmalya-panigrahi.github.io/learn-phase-chemistry/',
+  'https://nirmalya-panigrahi.github.io/learn-spectroscopy/',
+  'https://nirmalya-panigrahi.github.io/learn-coordination-chem/',
 ];
 
 describe('Olympiad Atlas integration tests', () => {
-  it('renders the hero, all five module URLs opening in the same tab, and the roadmap (Blue Pill)', () => {
+  it('renders the hero, all nine module URLs opening in the same tab, and the roadmap (Blue Pill)', () => {
     render(<App />);
 
     expect(
@@ -21,7 +25,7 @@ describe('Olympiad Atlas integration tests', () => {
 
     const catalogSection = screen.getByRole('region', {name: /atlas modules/i});
     const moduleLinks = within(catalogSection).getAllByRole('link');
-    expect(moduleLinks).toHaveLength(5);
+    expect(moduleLinks).toHaveLength(9);
 
     const renderedHrefs = moduleLinks.map((link) => link.getAttribute('href'));
     expect(renderedHrefs).toEqual(EXPECTED_URLS);
@@ -52,16 +56,29 @@ describe('Olympiad Atlas integration tests', () => {
     expect(
       within(filterGroup).getByRole('button', {name: /mathematics/i}),
     ).toHaveAttribute('aria-pressed', 'true');
-    expect(screen.getByText('Showing 2 modules')).toBeInTheDocument();
+    expect(screen.getByText('Showing 3 modules')).toBeInTheDocument();
 
     const searchInput = screen.getByRole('searchbox', {name: /search modules/i});
-    await user.type(searchInput, 'inversion');
+    await user.type(searchInput, 'lattice');
     expect(screen.getByText('Showing 1 module')).toBeInTheDocument();
 
     const clearBtn = screen.getByRole('button', {name: /clear search query/i});
     await user.click(clearBtn);
     expect(searchInput).toHaveValue('');
-    expect(screen.getByText('Showing 2 modules')).toBeInTheDocument();
+    expect(screen.getByText('Showing 3 modules')).toBeInTheDocument();
+
+    await user.click(within(filterGroup).getByRole('button', {name: /chemistry/i}));
+    expect(screen.getByText('Showing 3 modules')).toBeInTheDocument();
+    const catalogSection = screen.getByRole('region', {name: /atlas modules/i});
+    expect(
+      within(catalogSection).getByRole('link', {name: /phase chemistry/i}),
+    ).toBeInTheDocument();
+    expect(
+      within(catalogSection).getByRole('link', {name: /spectroscopy/i}),
+    ).toBeInTheDocument();
+    expect(
+      within(catalogSection).getByRole('link', {name: /coordination chemistry/i}),
+    ).toBeInTheDocument();
 
     await user.type(searchInput, 'quantum-nonexistent');
     expect(screen.getByText('Showing 0 modules')).toBeInTheDocument();
@@ -70,7 +87,7 @@ describe('Olympiad Atlas integration tests', () => {
     ).toBeInTheDocument();
 
     await user.click(screen.getByRole('button', {name: /reset filters/i}));
-    expect(screen.getByText('Showing 5 modules')).toBeInTheDocument();
+    expect(screen.getByText('Showing 9 modules')).toBeInTheDocument();
     expect(searchInput).toHaveValue('');
   });
 

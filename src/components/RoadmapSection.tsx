@@ -40,9 +40,6 @@ export function RoadmapSection() {
                 <h3 className="font-serif text-2xl font-medium text-[#0F2342]">
                   {pathway.competition}
                 </h3>
-                <p className="mt-1 font-mono text-xs text-[#4B5B73] tabular-nums">
-                  {pathway.sequence}
-                </p>
                 <p className="mt-3 text-sm leading-relaxed text-[#4B5B73]">
                   {pathway.summary}
                 </p>
@@ -51,12 +48,7 @@ export function RoadmapSection() {
               <ol className="mt-6 flex flex-1 flex-col divide-y divide-[#EFF3F8] border-t border-[#EFF3F8]">
                 {pathway.stages.map((stage) => (
                   <li key={`${pathway.track}-${stage.order}`} className="py-5">
-                    <p className="font-mono text-xs text-[#4B5B73] tabular-nums">
-                      <span className="text-[#9A7B3E]">Stage {stage.order}</span>
-                      <span className="mx-2 text-[#C3CEDE]" aria-hidden="true">·</span>
-                      <span>{stage.level}</span>
-                    </p>
-                    <h4 className="mt-1.5 text-base font-semibold text-[#0F2342]">
+                    <h4 className="text-base font-semibold text-[#0F2342]">
                       {stage.title}
                     </h4>
                     <p className="mt-1.5 text-sm leading-relaxed text-[#4B5B73]">

@@ -44,14 +44,6 @@ export function Hero() {
               View Exam Roadmap
             </a>
           </div>
-
-          <p className="mt-8 text-xs text-[#4B5B73] tabular-nums">
-            <span>9 interactive modules</span>
-            <span className="mx-2 text-[#C3CEDE]" aria-hidden="true">·</span>
-            <span>IMO, IPhO, IOAA &amp; IChO tracks</span>
-            <span className="mx-2 text-[#C3CEDE]" aria-hidden="true">·</span>
-            <span>Open-access on GitHub Pages</span>
-          </p>
         </div>
 
         <figure className="flex flex-col justify-center lg:col-span-6">
@@ -65,9 +57,6 @@ export function Hero() {
               priority
             />
           </div>
-          <figcaption className="mt-3 font-mono text-[11px] text-[#4B5B73]">
-            {HERO_PLATE.caption}
-          </figcaption>
         </figure>
       </div>
     </section>

@@ -52,8 +52,7 @@ export function ModuleCard({module, featured = false}: ModuleCardProps) {
         </div>
 
         <div className="mt-6 flex flex-col gap-3 border-t border-[#EFF3F8] pt-4">
-          <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#4B5B73]">
-            <span>{module.exams}</span>
+          <div className="flex flex-wrap items-center gap-2 text-xs text-[#4B5B73]">
             <span className="font-mono text-[11px] text-[#0F2342]/80 tabular-nums">
               {module.focusNotation}
             </span>
